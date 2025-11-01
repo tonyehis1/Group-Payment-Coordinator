@@ -195,7 +195,6 @@
         (ok true)
     )
 )
-
 ;; Close a payment (organizer only)
 (define-public (close-payment (payment-id uint))
     (let
