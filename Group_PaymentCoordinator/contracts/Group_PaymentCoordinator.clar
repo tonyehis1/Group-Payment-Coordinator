@@ -248,7 +248,6 @@
         (ok true)
     )
 )
-
 ;; Remove participant (organizer only, before participant pays)
 (define-public (remove-participant
     (payment-id uint)
