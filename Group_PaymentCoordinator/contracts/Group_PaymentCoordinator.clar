@@ -124,7 +124,6 @@
         (ok payment-id)
     )
 )
-
 ;; Add a participant to a payment
 (define-public (add-participant 
     (payment-id uint)
