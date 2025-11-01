@@ -94,7 +94,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new group payment
 (define-public (create-payment 
     (title (string-ascii 100))
