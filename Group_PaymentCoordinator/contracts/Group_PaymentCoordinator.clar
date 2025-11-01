@@ -211,7 +211,6 @@
         (ok true)
     )
 )
-
 ;; Reopen a payment (organizer only)
 (define-public (reopen-payment (payment-id uint))
     (let
