@@ -227,7 +227,6 @@
         (ok true)
     )
 )
-
 ;; Update participant share amount (organizer only, before participant pays)
 (define-public (update-participant-share
     (payment-id uint)
