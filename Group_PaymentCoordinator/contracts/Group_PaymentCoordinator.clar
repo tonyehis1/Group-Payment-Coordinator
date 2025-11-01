@@ -160,7 +160,6 @@
         (ok true)
     )
 )
-
 ;; Make a payment
 (define-public (make-payment (payment-id uint) (amount uint))
     (let
